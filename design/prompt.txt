@@ -1,0 +1,2 @@
+make it a react app which i will run in android
+ You can hotlink images from the html

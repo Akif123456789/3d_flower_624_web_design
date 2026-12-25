@@ -1,0 +1,52 @@
+Stardust Lily — 3D Animations Used in Code
+============================================
+
+Primary Interactive Animations
+------------------------------
+1. Flip Animation
+   - Smooth WebGL 3D Y-axis spin-flip transition when switching between flowers (Previous, Next, Shuffle, or Flower Garden).
+   - Uses exponentially damped rotation.y in Three.js without remounting the WebGL canvas.
+   - Defined in: src/components/LilyCanvas.tsx
+
+2. 3D Parallax
+   - Smooth multi-layer depth parallax across the 3D flower sculpture and counter-moving Aurora backdrop.
+   - Reacts to touch drag, pointer hover, and mobile deviceorientation tilt.
+   - Defined in: src/components/LilyCanvas.tsx
+
+3. 3D Rotation
+   - Continuous gentle 3D orbital sway along X and Y axes, plus interactive drag-to-orbit inspection.
+   - Defined in: src/components/LilyCanvas.tsx
+
+4. Aurora Gradient
+   - Slow-drifting multi-color celestial aurora gradient behind the transparent WebGL 3D scene, tinted to match each bloom.
+   - Defined in: src/index.css (@keyframes aurora-drift, .aurora-layer) & src/App.tsx
+
+Real-Time 3D Botanical Animations
+---------------------------------
+5. 3D Petal Unfurling (Hold-to-Bloom)
+   - Every curved 3D petal rotates open on its receptacle pivot during inhale and closes softly on exhale.
+   - Defined in: src/utils/flower3d.ts & src/components/LilyCanvas.tsx
+
+6. Stamen Filament & Anther Breeze Sway
+   - Delicate 3D arched stamens sway gently with each breath phase.
+   - Defined in: src/utils/flower3d.ts & src/components/LilyCanvas.tsx
+
+7. Interior Heart Light Pulse
+   - Warm interior PointLights brighten inside each bloom as the petals open.
+   - Defined in: src/utils/flower3d.ts & src/components/LilyCanvas.tsx
+
+8. 3D Halo Ring Expansion & Rotation
+   - Luminous torus halo ring expands and rotates smoothly around the 3D bouquet.
+   - Defined in: src/utils/flower3d.ts & src/components/LilyCanvas.tsx
+
+9. Orbiting 3D Stardust Cloud
+   - 260 glowing 3D sprite particles orbit softly around the flower in full 3D depth.
+   - Defined in: src/utils/flower3d.ts & src/components/LilyCanvas.tsx
+
+10. Phase Progress Sweep
+    - Smooth compositor-only scaleX progress hairline inside the cadence dock.
+    - Defined in: src/App.tsx
+
+11. Flower Garden Bottom Sheet Transition
+    - Smooth slide-up transition for the 624-flower mobile picker drawer.
+    - Defined in: src/components/FlowerPicker.tsx & src/index.css (.anim-sheet-up)

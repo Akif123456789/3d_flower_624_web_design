@@ -1,0 +1,6 @@
+{
+  "name": "Stardust Lily",
+  "description": "An interactive botanical breathing sanctuary with luminous stardust lilies, gentle chimes, and guided breath cadences.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
